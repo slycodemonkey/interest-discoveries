@@ -32,6 +32,16 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+process.env
+
+# secrets / keys
+*.key
+*.pem
+*.p12
+*.pfx
+*credentials*
+*secret*
 
 # vercel
 .vercel
@@ -39,3 +49,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# third-party clones / separate demos / large dumps (kept local, not published)
+/livekit-git/
+/livekit-server/
+/vibe-demo-1sghgj/
+/avatar_server/lk_dump/
